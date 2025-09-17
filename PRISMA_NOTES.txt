@@ -1,0 +1,1 @@
+Run `npx prisma generate` then `npx prisma migrate dev --name init` to create the SQLite DB.

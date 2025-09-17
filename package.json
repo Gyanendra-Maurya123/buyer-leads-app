@@ -1,0 +1,31 @@
+{
+  "name": "buyer-leads-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "prisma:migrate": "prisma migrate dev --name init --preview-feature",
+    "prisma:generate": "prisma generate",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.16.2",
+    "bcryptjs": "2.4.3",
+    "csv-parse": "5.3.6",
+    "nano-id": "1.0.0",
+    "next": "14.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "zod": "3.22.2"
+  },
+  "devDependencies": {
+    "@types/node": "20.4.2",
+    "@types/react": "18.2.21",
+    "eslint": "8.48.0",
+    "prisma": "^6.16.2",
+    "typescript": "5.1.6",
+    "vitest": "0.32.0"
+  }
+}
